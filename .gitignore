@@ -1,0 +1,38 @@
+# 데이터
+data/raw/
+data/processed/
+*.csv
+*.pkl
+*.pickle
+
+# 모델
+outputs/models/
+*.h5
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# 환경
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Colab
+*.ipynb
+
+# 기타
+*.log
